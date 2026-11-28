@@ -1,8 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap");
 
 /* =========================================================
    JENNIFAR NANCY - DEVELOPER PORTFOLIO
    Theme: Black + Purple Glassmorphism
-   Font: Times New Roman
+   Font: Inter (text) + JetBrains Mono (code)
    Responsive: Desktop | Laptop | Tablet | Mobile
 ========================================================= */
 
@@ -42,7 +43,13 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Times New Roman", Times, serif;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* Code window uses a monospace font */
+.code-window,
+.code-window * {
+    font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
 }
 
 html {
@@ -172,7 +179,7 @@ section {
 
 .logo {
     flex-shrink: 0;
-    font-size: 36px !important;
+    font-size: 26px !important;
     font-weight: bold;
     white-space: nowrap;
 }
@@ -190,7 +197,7 @@ section {
 }
 
 .nav-links a {
-    font-size: 19px !important;
+    font-size: 16px !important;
     font-weight: bold;
     color: #D2CDDD;
     white-space: nowrap;
@@ -252,14 +259,14 @@ section {
 }
 
 .intro {
-    font-size: 18px;
-    letter-spacing: 5px;
+    font-size: 13px;
+    letter-spacing: 4px;
     margin-bottom: 22px;
     color: var(--purple-light);
 }
 
 .hero h1 {
-    font-size: clamp(55px, 5.5vw, 85px);
+    font-size: clamp(40px, 4.2vw, 64px);
     font-weight: 800;
     line-height: 1.12;
     letter-spacing: -1px;
@@ -276,7 +283,7 @@ section {
 }
 
 .hero h2 {
-    font-size: clamp(25px, 2.5vw, 38px);
+    font-size: clamp(20px, 2vw, 28px);
     font-weight: 500;
     line-height: 1.4;
     margin-top: 20px;
@@ -284,9 +291,9 @@ section {
 
 .description {
     width: 100%;
-    max-width: 800px;
-    font-size: 20px;
-    line-height: 1.8;
+    max-width: 680px;
+    font-size: 17px;
+    line-height: 1.75;
     color: var(--muted);
     margin-top: 22px;
     text-align: justify;
@@ -312,10 +319,10 @@ section {
     justify-content: center;
     align-items: center;
 
-    min-height: 55px;
-    padding: 15px 32px;
+    min-height: 48px;
+    padding: 12px 28px;
 
-    font-size: 19px;
+    font-size: 16px;
     font-weight: bold;
     border-radius: 9px;
 
@@ -380,7 +387,7 @@ section {
     flex-wrap: wrap;
     gap: 10px;
 
-    font-size: 15px;
+    font-size: 13px;
     letter-spacing: 1.5px;
     margin-bottom: 22px;
     color: #C9B9E8;
@@ -414,7 +421,7 @@ section {
     gap: 18px;
     padding: 15px 18px;
     border-bottom: 1px solid var(--border);
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .window-dots {
@@ -440,8 +447,8 @@ section {
 
 .code-content {
     padding: 25px 18px;
-    font-size: 15px;
-    line-height: 2.2;
+    font-size: 14px;
+    line-height: 2;
     overflow-x: auto;
 }
 
@@ -476,7 +483,7 @@ section {
     gap: 10px;
 
     padding-top: 22px;
-    font-size: 13px;
+    font-size: 12px;
     letter-spacing: 1.5px;
     color: #AAA6BD;
 }
@@ -491,7 +498,7 @@ section {
 }
 
 .section-heading h2 {
-    font-size: clamp(38px, 4.5vw, 58px);
+    font-size: clamp(30px, 3.4vw, 44px);
     line-height: 1.2;
     font-weight: bold;
 }
@@ -508,7 +515,7 @@ section {
 }
 
 .section-label {
-    font-size: 17px;
+    font-size: 14px;
     letter-spacing: 3px;
     color: var(--purple-light);
 }
@@ -517,7 +524,7 @@ section {
     max-width: 900px;
     color: var(--muted);
     margin: -22px 0 35px;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
     text-align: justify;
 }
@@ -540,13 +547,13 @@ section {
 }
 
 .about-text h3 {
-    font-size: 34px;
+    font-size: 28px;
     line-height: 1.35;
     margin-bottom: 20px;
 }
 
 .about-text p {
-    font-size: 19px;
+    font-size: 17px;
     line-height: 1.85;
     margin-bottom: 18px;
     color: var(--muted);
@@ -566,13 +573,13 @@ section {
 }
 
 .about-card h3 {
-    font-size: 24px;
+    font-size: 20px;
     line-height: 1.3;
     margin: 12px 0;
 }
 
 .about-card p {
-    font-size: 17px;
+    font-size: 15px;
     line-height: 1.65;
     color: var(--muted);
     text-align: left;
@@ -581,7 +588,7 @@ section {
 
 .card-number {
     color: var(--purple);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -607,13 +614,13 @@ section {
 }
 
 .skill-card h3 {
-    font-size: 24px;
+    font-size: 20px;
     line-height: 1.35;
     margin-bottom: 15px;
 }
 
 .skill-card p {
-    font-size: 17px;
+    font-size: 15px;
     line-height: 1.7;
     color: var(--muted);
     text-align: left;
@@ -652,7 +659,7 @@ section {
     padding: 25px;
     text-align: center;
 
-    font-size: 16px;
+    font-size: 14px;
     letter-spacing: 2px;
     color: #E1C9FF;
 
@@ -668,7 +675,7 @@ section {
 }
 
 .project-type {
-    font-size: 13px;
+    font-size: 12px;
     letter-spacing: 2px;
     color: var(--purple-light);
     font-weight: bold;
@@ -676,19 +683,19 @@ section {
 }
 
 .project-info h3 {
-    font-size: 26px;
+    font-size: 22px;
     line-height: 1.3;
     margin-bottom: 12px;
 }
 
 .project-info h4 {
-    font-size: 16px;
+    font-size: 15px;
     margin-bottom: 12px;
     color: #D8C5F5;
 }
 
 .project-info > p {
-    font-size: 17px;
+    font-size: 15px;
     line-height: 1.75;
     color: var(--muted);
     text-align: justify;
@@ -704,7 +711,7 @@ section {
 }
 
 .tech-tags span {
-    font-size: 14px;
+    font-size: 13px;
     padding: 8px 13px;
     background: rgba(168, 85, 247, 0.12);
     border: 1px solid var(--border);
@@ -715,7 +722,7 @@ section {
 .project-link {
     display: inline-block;
     color: var(--purple-light);
-    font-size: 16px;
+    font-size: 15px;
     font-weight: bold;
     margin-top: auto;
     padding-top: 22px;
@@ -728,7 +735,7 @@ section {
 .project-company {
     margin-top: 15px;
     color: #BDA5E5;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 
@@ -756,20 +763,20 @@ section {
 }
 
 .experience-card h3 {
-    font-size: 26px;
+    font-size: 22px;
     line-height: 1.35;
     margin: 8px 0;
 }
 
 .experience-card h4 {
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.5;
     color: #B57AFF;
     margin-bottom: 15px;
 }
 
 .experience-card p:last-child {
-    font-size: 17px;
+    font-size: 15px;
     color: var(--muted);
     line-height: 1.8;
     text-align: justify;
@@ -792,13 +799,13 @@ section {
 }
 
 .contact-message h3 {
-    font-size: 34px;
+    font-size: 28px;
     line-height: 1.4;
     margin-bottom: 18px;
 }
 
 .contact-message p {
-    font-size: 19px;
+    font-size: 17px;
     line-height: 1.8;
     color: var(--muted);
     text-align: justify;
@@ -807,7 +814,7 @@ section {
 .contact-description {
     max-width: 750px;
     color: var(--muted);
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.8;
     margin: -20px 0 35px;
     text-align: justify;
@@ -827,14 +834,14 @@ section {
 
 .contact-links a span {
     display: block;
-    font-size: 14px;
+    font-size: 13px;
     letter-spacing: 2px;
     color: var(--purple-light);
     margin-bottom: 8px;
 }
 
 .contact-links strong {
-    font-size: 18px;
+    font-size: 16px;
     overflow-wrap: anywhere;
 }
 
@@ -860,14 +867,14 @@ section {
 }
 
 .contact-card h3 {
-    font-size: 15px;
+    font-size: 14px;
     letter-spacing: 2px;
     color: #BD5CFF;
     margin-bottom: 8px;
 }
 
 .contact-card a {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: bold;
     color: white;
     overflow-wrap: anywhere;
@@ -942,7 +949,7 @@ section {
 }
 
 .footer h3 {
-    font-size: 36px;
+    font-size: 30px;
     font-weight: 800;
     margin-bottom: 15px;
     text-align: center;
@@ -952,14 +959,14 @@ section {
     max-width: 850px;
     margin: 8px auto 0;
     color: var(--muted);
-    font-size: 19px;
+    font-size: 16px;
     line-height: 1.8;
     text-align: center !important;
 }
 
 .footer .copyright {
     margin-top: 25px;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 
@@ -993,7 +1000,7 @@ section {
     }
 
     .hero h1 {
-        font-size: 88px;
+        font-size: 64px;
     }
 
     .about-layout {
@@ -1014,7 +1021,7 @@ section {
     }
 
     .logo {
-        font-size: 30px !important;
+        font-size: 24px !important;
     }
 
     .nav-links {
@@ -1022,7 +1029,7 @@ section {
     }
 
     .nav-links a {
-        font-size: 16px !important;
+        font-size: 15px !important;
     }
 
     .hero {
@@ -1031,11 +1038,11 @@ section {
     }
 
     .hero h1 {
-        font-size: clamp(48px, 5.5vw, 65px);
+        font-size: clamp(36px, 4.8vw, 52px);
     }
 
     .description {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     .about-layout {
@@ -1073,7 +1080,7 @@ section {
     }
 
     .logo {
-        font-size: 27px !important;
+        font-size: 24px !important;
     }
 
     .nav-links {
@@ -1092,11 +1099,11 @@ section {
     }
 
     .hero h1 {
-        font-size: 48px;
+        font-size: 40px;
     }
 
     .hero h2 {
-        font-size: 25px;
+        font-size: 22px;
     }
 
     .intro {
@@ -1105,7 +1112,7 @@ section {
     }
 
     .description {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .workspace-card {
@@ -1172,7 +1179,7 @@ section {
     }
 
     .logo {
-        font-size: 29px !important;
+        font-size: 24px !important;
     }
 
     .nav-links {
@@ -1197,7 +1204,7 @@ section {
     .nav-links a {
         flex-shrink: 0;
         white-space: nowrap;
-        font-size: 15px !important;
+        font-size: 14px !important;
     }
 
 
@@ -1216,23 +1223,23 @@ section {
     }
 
     .intro {
-        font-size: 13px;
+        font-size: 12px;
         letter-spacing: 3px;
         margin-bottom: 18px;
     }
 
     .hero h1 {
-        font-size: clamp(43px, 10vw, 60px);
+        font-size: clamp(34px, 9vw, 44px);
         line-height: 1.15;
     }
 
     .hero h2 {
-        font-size: 23px;
+        font-size: 20px;
         line-height: 1.4;
     }
 
     .description {
-        font-size: 16px;
+        font-size: 15px;
         line-height: 1.8;
         text-align: left;
     }
@@ -1246,7 +1253,7 @@ section {
     .btn-secondary {
         min-height: 48px;
         padding: 13px 23px;
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .hero-visual {
@@ -1297,11 +1304,11 @@ section {
     }
 
     .section-heading h2 {
-        font-size: 38px;
+        font-size: 30px;
     }
 
     .section-label {
-        font-size: 14px;
+        font-size: 13px;
         letter-spacing: 2px;
     }
 
@@ -1322,12 +1329,12 @@ section {
 
     .about-text h3,
     .contact-message h3 {
-        font-size: 26px;
+        font-size: 24px;
     }
 
     .about-text p,
     .contact-message p {
-        font-size: 16px;
+        font-size: 15px;
         line-height: 1.8;
         text-align: left;
     }
@@ -1342,11 +1349,11 @@ section {
     }
 
     .about-card h3 {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .about-card p {
-        font-size: 15px;
+        font-size: 14px;
     }
 
 
@@ -1363,11 +1370,11 @@ section {
     }
 
     .skill-card h3 {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .skill-card p {
-        font-size: 15px;
+        font-size: 14px;
     }
 
 
@@ -1389,16 +1396,16 @@ section {
     }
 
     .project-info h3 {
-        font-size: 23px;
+        font-size: 20px;
     }
 
     .project-info > p {
-        font-size: 16px;
+        font-size: 15px;
         text-align: left;
     }
 
     .tech-tags span {
-        font-size: 13px;
+        font-size: 12px;
     }
 
 
@@ -1415,15 +1422,15 @@ section {
     }
 
     .experience-card h3 {
-        font-size: 22px;
+        font-size: 20px;
     }
 
     .experience-card h4 {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .experience-card p:last-child {
-        font-size: 15px;
+        font-size: 14px;
         text-align: left;
     }
 
@@ -1431,7 +1438,7 @@ section {
     /* Contact */
 
     .contact-description {
-        font-size: 16px;
+        font-size: 15px;
         margin-top: -10px;
         margin-bottom: 25px;
         text-align: left;
@@ -1450,7 +1457,7 @@ section {
     }
 
     .contact-links strong {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .contact-card {
@@ -1465,11 +1472,11 @@ section {
     }
 
     .footer h3 {
-        font-size: 29px;
+        font-size: 26px;
     }
 
     .footer p {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .footer .copyright {
@@ -1486,7 +1493,7 @@ section {
 @media (max-width: 380px) {
 
     .logo {
-        font-size: 25px !important;
+        font-size: 22px !important;
     }
 
     .nav-links {
@@ -1494,7 +1501,7 @@ section {
     }
 
     .nav-links a {
-        font-size: 14px !important;
+        font-size: 13px !important;
     }
 
     .hero {
@@ -1503,15 +1510,15 @@ section {
     }
 
     .hero h1 {
-        font-size: 41px;
+        font-size: 32px;
     }
 
     .hero h2 {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .description {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .hero-buttons {
@@ -1543,7 +1550,7 @@ section {
     }
 
     .section-heading h2 {
-        font-size: 32px;
+        font-size: 28px;
     }
 
     .about-card,
@@ -1559,6 +1566,647 @@ section {
         padding: 19px;
     }
 
+}
+
+
+/* =========================================================
+   21B. ABOUT + SKILL CARDS - HOVER EFFECT
+========================================================= */
+
+.about-details .about-card,
+.skills-container .skill-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease,
+                background 0.35s ease;
+}
+
+/* animated gradient line on top of the card */
+.about-details .about-card::before,
+.skills-container .skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s ease;
+    z-index: 2;
+}
+
+/* soft purple glow in the corner */
+.about-details .about-card::after,
+.skills-container .skill-card::after {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.35), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.about-details .about-card > *,
+.skills-container .skill-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.about-details .about-card:hover,
+.skills-container .skill-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: var(--purple-light) !important;
+    background: linear-gradient(145deg,
+                rgba(52, 34, 82, 0.95),
+                rgba(24, 17, 44, 0.98)) !important;
+    box-shadow: 0 22px 50px rgba(130, 55, 220, 0.30),
+                0 0 0 1px rgba(192, 132, 252, 0.25);
+}
+
+.about-details .about-card:hover::before,
+.skills-container .skill-card:hover::before {
+    transform: scaleX(1);
+}
+
+.about-details .about-card:hover::after,
+.skills-container .skill-card:hover::after {
+    opacity: 1;
+}
+
+.about-details .about-card h3,
+.skills-container .skill-card h3 {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.about-details .about-card:hover h3,
+.skills-container .skill-card:hover h3 {
+    color: var(--purple-light);
+    transform: translateX(4px);
+}
+
+.about-details .about-card .card-number,
+.skills-container .skill-card .card-number {
+    display: inline-block;
+    transition: letter-spacing 0.3s ease, color 0.3s ease;
+}
+
+.about-details .about-card:hover .card-number,
+.skills-container .skill-card:hover .card-number {
+    letter-spacing: 4px;
+    color: #E9D5FF;
+}
+
+.about-details .about-card:hover p,
+.skills-container .skill-card:hover p {
+    color: #EDE5FF;
+}
+
+
+/* =========================================================
+   21C. PROJECT CARDS + TECH TAGS - HOVER EFFECT
+========================================================= */
+
+.projects-container .project-card {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease,
+                background 0.35s ease;
+}
+
+/* animated gradient line on top of the card */
+.projects-container .project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s ease;
+    z-index: 3;
+}
+
+.projects-container .project-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: var(--purple-light) !important;
+    background: linear-gradient(145deg,
+                rgba(52, 34, 82, 0.95),
+                rgba(24, 17, 44, 0.98)) !important;
+    box-shadow: 0 22px 50px rgba(130, 55, 220, 0.30),
+                0 0 0 1px rgba(192, 132, 252, 0.25);
+}
+
+.projects-container .project-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* top banner: brighter + label spreads out */
+.project-visual,
+.project-visual-two,
+.project-visual-three {
+    transition: letter-spacing 0.35s ease, color 0.35s ease, filter 0.35s ease;
+}
+
+.project-card:hover .project-visual,
+.project-card:hover .project-visual-two,
+.project-card:hover .project-visual-three {
+    letter-spacing: 3.5px;
+    color: #FFFFFF;
+    filter: brightness(1.25);
+}
+
+/* text inside the card */
+.project-type {
+    transition: letter-spacing 0.3s ease, color 0.3s ease;
+}
+
+.project-info h3 {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.project-info > p {
+    transition: color 0.3s ease;
+}
+
+.project-card:hover .project-type {
+    letter-spacing: 3.5px;
+    color: #E9D5FF;
+}
+
+.project-card:hover .project-info h3 {
+    color: var(--purple-light);
+    transform: translateX(4px);
+}
+
+.project-card:hover .project-info > p {
+    color: #EDE5FF;
+}
+
+.project-link {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.project-card:hover .project-link {
+    transform: translateX(5px);
+}
+
+/* small tech boxes (Python, Flask, MySQL ...) */
+.tech-tags span {
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease,
+                color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.tech-tags span:hover {
+    transform: translateY(-4px);
+    background: var(--gradient);
+    border-color: var(--purple-light);
+    color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(168, 85, 247, 0.40);
+}
+
+
+/* =========================================================
+   21D. EXPERIENCE + CONTACT + HERO - HOVER EFFECTS
+========================================================= */
+
+/* ---------- Experience cards ---------- */
+
+.experience-container .experience-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease,
+                background 0.35s ease;
+}
+
+.experience-container .experience-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s ease;
+    z-index: 2;
+}
+
+.experience-container .experience-card::after {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.35), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.experience-container .experience-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.experience-container .experience-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: var(--purple-light) !important;
+    background: linear-gradient(145deg,
+                rgba(52, 34, 82, 0.95),
+                rgba(24, 17, 44, 0.98)) !important;
+    box-shadow: 0 22px 50px rgba(130, 55, 220, 0.30),
+                0 0 0 1px rgba(192, 132, 252, 0.25);
+}
+
+.experience-container .experience-card:hover::before {
+    transform: scaleX(1);
+}
+
+.experience-container .experience-card:hover::after {
+    opacity: 1;
+}
+
+.experience-card h3,
+.experience-card h4,
+.experience-card p {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.experience-card:hover h3 {
+    color: var(--purple-light);
+    transform: translateX(4px);
+}
+
+.experience-card:hover h4 {
+    color: #D8B4FE;
+}
+
+.experience-card:hover p:last-child {
+    color: #EDE5FF;
+}
+
+
+/* ---------- Contact link boxes (Email / GitHub / LinkedIn) ---------- */
+
+.contact-links a {
+    position: relative;
+    overflow: hidden;
+}
+
+/* purple bar that slides in on the left */
+.contact-links a::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--gradient);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.4s ease;
+}
+
+.contact-links a span,
+.contact-links a strong {
+    display: block;
+    transition: letter-spacing 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-links a:hover {
+    transform: translateY(-6px) scale(1.02);
+    border-color: var(--purple-light) !important;
+    background: linear-gradient(145deg,
+                rgba(52, 34, 82, 0.95),
+                rgba(24, 17, 44, 0.98)) !important;
+    box-shadow: 0 20px 45px rgba(130, 55, 220, 0.30),
+                0 0 0 1px rgba(192, 132, 252, 0.25);
+}
+
+.contact-links a:hover::before {
+    transform: scaleY(1);
+}
+
+.contact-links a:hover span {
+    letter-spacing: 3.5px;
+    color: #E9D5FF;
+}
+
+.contact-links a:hover strong {
+    color: var(--purple-light);
+    transform: translateX(6px);
+}
+
+
+/* ---------- Hero: workspace card + code lines ---------- */
+
+.workspace-card {
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.workspace-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--purple-light) !important;
+    box-shadow: 0 25px 60px rgba(130, 55, 220, 0.35),
+                0 0 0 1px rgba(192, 132, 252, 0.25);
+}
+
+.code-content p {
+    padding: 0 8px;
+    border-radius: 6px;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.code-content p:hover {
+    background: rgba(168, 85, 247, 0.14);
+    transform: translateX(6px);
+}
+
+.code-content p:hover span {
+    color: var(--purple-light);
+}
+
+.workspace-footer span,
+.workspace-footer b {
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+.workspace-footer > *:hover {
+    color: var(--purple-light);
+    letter-spacing: 2.5px;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 14px 36px rgba(147, 51, 234, 0.50);
+}
+
+.btn-secondary:hover {
+    border-color: var(--purple-light);
+    box-shadow: 0 10px 28px rgba(168, 85, 247, 0.25);
+}
+
+
+/* =========================================================
+   21E. FOOTER - UNIQUE EXTRAS
+========================================================= */
+
+.footer {
+    position: relative;
+    overflow: hidden;
+    border-top: none !important;
+}
+
+/* flowing purple-blue light line on top of the footer */
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg,
+                transparent, #A855F7, #6366F1, #A855F7, transparent);
+    background-size: 200% 100%;
+    animation: footerFlow 4s linear infinite;
+}
+
+@keyframes footerFlow {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Java-style signature line with a blinking cursor */
+.footer::after {
+    content: 'System.out.println("Thanks for visiting!");';
+    display: block;
+    margin-top: 22px;
+    font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    color: #7C6A9E;
+    transition: color 0.3s ease;
+}
+
+.footer:hover::after {
+    color: var(--purple-light);
+}
+
+/* logo glow on hover */
+.footer h3 {
+    transition: letter-spacing 0.35s ease, text-shadow 0.35s ease;
+    cursor: default;
+}
+
+.footer h3:hover {
+    letter-spacing: 3px;
+    text-shadow: 0 0 22px rgba(168, 85, 247, 0.75);
+}
+
+
+/* =========================================================
+   21F. HERO TEXT - UNIQUE EXTRAS
+========================================================= */
+
+/* staggered fade-up when the page loads */
+.hero-content > * {
+    opacity: 0;
+    animation: heroUp 0.8s ease forwards;
+}
+
+.hero-content > *:nth-child(1) { animation-delay: 0.10s; }
+.hero-content > *:nth-child(2) { animation-delay: 0.25s; }
+.hero-content > *:nth-child(3) { animation-delay: 0.40s; }
+.hero-content > *:nth-child(4) { animation-delay: 0.55s; }
+.hero-content > *:nth-child(5) { animation-delay: 0.70s; }
+.hero-content > *:nth-child(6) { animation-delay: 0.85s; }
+
+@keyframes heroUp {
+    from { opacity: 0; transform: translateY(22px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* small line before "WELCOME TO MY PORTFOLIO" */
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.intro::before {
+    content: "";
+    width: 40px;
+    height: 2px;
+    background: var(--gradient);
+    border-radius: 2px;
+}
+
+/* name: flowing gradient shimmer + glow on hover */
+.hero h1 span {
+    background-image: linear-gradient(110deg,
+                      #A855F7, #6366F1, #C084FC, #A855F7);
+    background-size: 300% auto;
+    animation: nameShimmer 6s linear infinite;
+    transition: filter 0.35s ease;
+}
+
+.hero h1 span:hover {
+    filter: drop-shadow(0 0 18px rgba(168, 85, 247, 0.55));
+}
+
+@keyframes nameShimmer {
+    0%   { background-position: 0% center; }
+    100% { background-position: 300% center; }
+}
+
+/* blinking cursor after the role line */
+.hero h2::after {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: 0.85em;
+    margin-left: 8px;
+    background: var(--purple-light);
+    vertical-align: -0.08em;
+    animation: cursorBlink 1s steps(1) infinite;
+}
+
+@keyframes cursorBlink {
+    0%, 50%   { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* buttons: light shine sweeps across on hover */
+.btn-primary,
+.btn-secondary {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before,
+.btn-secondary::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(100deg,
+                transparent, rgba(255, 255, 255, 0.28), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.6s ease;
+}
+
+.btn-primary:hover::before,
+.btn-secondary:hover::before {
+    left: 130%;
+}
+
+
+/* =========================================================
+   21G. SECTION HEADINGS + ABOUT TEXT - UNIQUE EXTRAS
+========================================================= */
+
+/* small line before every section label (GET TO KNOW ME, etc.) */
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.section-label::before {
+    content: "";
+    width: 40px;
+    height: 2px;
+    background: var(--gradient);
+    border-radius: 2px;
+}
+
+/* purple part of every heading: flowing gradient shimmer */
+.section-heading h2 span {
+    background-image: linear-gradient(110deg,
+                      #A855F7, #6366F1, #C084FC, #A855F7);
+    background-size: 300% auto;
+    animation: nameShimmer 6s linear infinite;
+}
+
+/* justified paragraphs everywhere - same style on the whole website.
+   hyphens:auto splits long words at line ends so word gaps stay small */
+.description,
+.about-text p,
+.section-description,
+.contact-message p,
+.contact-description,
+.project-info > p,
+.experience-card p:last-child {
+    text-align: justify;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
+
+/* small screens: left aligned (narrow lines look bad when justified) */
+@media (max-width: 600px) {
+    .description,
+    .about-text p,
+    .section-description,
+    .contact-message p,
+    .contact-description,
+    .project-info > p,
+    .experience-card p:last-child {
+        text-align: left;
+    }
+}
+
+/* About heading with a gradient bar on the left */
+.about-text h3 {
+    padding-left: 18px;
+    border-left: 4px solid;
+    border-image: linear-gradient(180deg, #A855F7, #6366F1) 1;
+}
+
+/* About paragraphs: highlight the one you hover */
+.about-text p {
+    padding: 8px 14px 8px 18px;
+    margin-bottom: 8px;
+    border-left: 4px solid transparent;
+    border-radius: 0 10px 10px 0;
+    transition: background 0.3s ease,
+                border-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* hover: text stays exactly in place, only the highlight appears */
+.about-text p:hover {
+    background: rgba(168, 85, 247, 0.08);
+    border-left-color: var(--purple);
+    color: #EDE5FF;
 }
 
 
